@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Кездесуді растау{%endblock %}
+{% block meta_description %}Appointment{% endblock %}
+
+{% block content %}
+
+  <!-- ***** Breadcrumb Area Start ***** -->
+  <div class="breadcumb-area bg-img bg-gradient-overlay" style="background-image: url({% static 'website/img/bg-img/12.jpg' %});">
+    <div class="container h-100">
+      <div class="row h-100 align-items-center">
+        <div class="col-12">
+          <h2 class="title">Кездесуді растау</h2>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="breadcumb--con">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item"><a href="#"><i class="fa fa-home"></i> Басты бет</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Кездесуді тағайындау</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ***** Breadcrumb Area End ***** -->
+  
+
+ 
+  <!-- ***** Contact Area Start ***** -->
+ 
+ <center>
+ 	<h1>Сіздің ақпаратыңыздың көрсетілуі</h1>
+	<strong>Есімі: </strong>{{your_name}}<br/>
+	<strong>Телефон: </strong>{{your_phone}}<br/>
+	<strong>Email: </strong>{{your_email}}<br/>
+	<strong>Мекен-жайы: </strong>{{your_address}}<br/>
+	<strong>Қашан: </strong>{{your_schedule}}<br/>
+	<strong>Кездесу күні: </strong>{{your_date}}<br/>
+  <strong>Дәрігер: </strong>{{your_doctor}}<br/>
+	<strong>Хабарлама: </strong>{{your_message}}<br/>
+
+
+<br/><br/>
+<strong>Ескерту: </strong>Бұл кездесу әлі орнатылған жоқ. Кездесуіңізді растау үшін сізбен жақын арада телефон арқылы байланысамыз.
+
+</center>
+<br/><br/><br/><br/>
+  <!-- ***** Contact Area End ***** -->
+
+{% endblock %}
+
+
+
+
+
+
+
+
+

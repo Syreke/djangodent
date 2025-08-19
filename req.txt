@@ -1,0 +1,9 @@
+asgiref
+dj-database-url
+Django
+django-heroku
+gunicorn
+python-decouple
+pytz
+sqlparse
+whitenoise

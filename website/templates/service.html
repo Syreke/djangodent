@@ -1,0 +1,244 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Қызметтер{%endblock %}
+{% block meta_description %}Find the current dental services offered by Dr. Elder DMD{% endblock %}
+
+{% block content %}
+
+
+
+  <!-- ***** Breadcrumb Area Start ***** -->
+  <div class="breadcumb-area bg-img bg-gradient-overlay" style="background-image: url(img/bg-img/12.jpg);">
+    <div class="container h-100">
+      <div class="row h-100 align-items-center">
+        <div class="col-12">
+          <h2 class="title">Қызметтер</h2>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="breadcumb--con">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item"><a href="#"><i class="fa fa-home"></i> Басты бет</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Қызметтер</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ***** Breadcrumb Area End ***** -->
+
+  <!-- ***** Services Area Start ***** -->
+  <section class="dento-services-area mt-50 mb-50">
+    <div class="container">
+      <div class="row">
+
+        <!-- Single Service Area -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="single-service--area text-center mb-50">
+            <div class="icon--">
+              <img src="{% static 'website/img/core-img/s6.png' %}" alt="">
+            </div>
+            <h5>Тістерді ағарту</h5>
+            <p>Шынайы күлімсіреу әрдайым қарым-қатынасқа көмектеседі, әсіресе егер адамның әдемі ақ тістері болса.</p>
+          </div>
+        </div>
+
+        <!-- Single Service Area -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="single-service--area text-center mb-50">
+            <div class="icon--">
+              <img src="{% static 'website/img/core-img/s7.png' %}" alt="">
+            </div>
+            <h5>Тіс имплантаттары</h5>
+            <p>Имплантация – тісі жоқ науқастарды сауықтыру мәселесін шешуге мүмкіндік беретін стоматологиядағы келешегі зор және озық әдістерінің бірі болып табылады.</p>
+          </div>
+        </div>
+
+        <!-- Single Service Area -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="single-service--area text-center mb-50">
+            <div class="icon--">
+              <img src="{% static 'website/img/core-img/s8.png' %}" alt="">
+            </div>
+            <h5>Тістерді жою</h5>
+            <p>Тіс нервін жою процедурасы жұмсақ целлюлоза тінінің экстракциясы - депулпация деп аталады.</p>
+          </div>
+        </div>
+
+        <!-- Single Service Area -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="single-service--area text-center mb-50">
+            <div class="icon--">
+              <img src="{% static 'website/img/core-img/s9.png' %}" alt="">
+            </div>
+            <h5>Косметикалық Стоматология</h5>
+            <p>     
+Косметикалық стоматология әдетте тістердің, десендердің немесе шағудың сыртқы түрін жақсартатын кез-келген стоматологиялық жұмысқа сілтеме жасау үшін қолданылады.</p>
+          </div>
+        </div>
+
+        <!-- Single Service Area -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="single-service--area text-center mb-50">
+            <div class="icon--">
+              <img src="{% static 'website/img/core-img/s10.png' %}" alt="">
+            </div>
+            <h5>Тексеру</h5>
+            <p>Тістің аса сезімталдығымен байланысты ауыру ұстамаларын немесе ауырсыну сезімдерін көптеген факторлар тудыруы мүмкін.</p>
+          </div>
+        </div>
+
+        <!-- Single Service Area -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="single-service--area text-center mb-50">
+            <div class="icon--">
+             <img src="{% static 'website/img/core-img/s7.png' %}" alt="">
+            </div>
+            <h5>Тістің ауыруы</h5>
+            <p>Тіс жегісі тудыратын ауырсыну тістің сезімталдығы кезінде туындайтын ауырсыну сияқты сезіледі.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- ***** Services Area End ***** -->
+
+  <!-- ***** Testimonials Area Start ***** -->
+  <section class="testimonials-area section-padding-100 bg-img bg-gradient-overlay jarallax clearfix" style="background-image: url('img/bg-img/7.jpg');">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <!-- Testimonials Slides -->
+          <div class="testimonials-slides owl-carousel">
+            <!-- Single Testimonials Slide -->
+            <div class="single-testimonial-slide d-flex align-items-center">
+              <!-- Thumbnail -->
+             <div class="testimonial-thumb">
+                <img src="{% static 'website/img/bg-img/8.jpg' %}" alt="">
+              </div>
+              <!-- Content -->
+              <div class="testimonial-content">
+                <h5>"Мен жаман тәжірибе үшін бірнеше жыл бойы тіс дәрігерінен аулақ болдым. SMS-ескерту бұған дейін бір жұмыс күні бұрын жіберіледі. Маған да қоңырау шалып, кездесуді растады. Содан бері мен осы жердің пациенті болдым. Менің тіс дәрігерім мені өте жігерлендіреді және көп көмектеседі. Керемет емдеулер және кеңестер.”</h5>
+                <h6>Артур</h6>
+                <p>Стоматология пациенті</p>
+              </div>
+            </div>
+
+            <!-- Single Testimonials Slide -->
+            <div class="single-testimonial-slide d-flex align-items-center">
+              <!-- Thumbnail -->
+               <div class="testimonial-thumb">
+                <img src="{% static 'website/img/bg-img/model.jpg' %}" alt="">
+              </div>
+              <!-- Content -->
+              <div class="testimonial-content">
+                <h5>“Мен сіздердің жасаған жұмысыңыз үшін, жан мен кәсіпқойлықтың үлкен үлесі үшін алғыс айтқым келеді. Сезімталдық, назар және адамның көзқарасы қазір сирек кездеседі, бірақ сіз оны пациенттеріңізге толықтай бересіз. Сіздерге үлкен рахмет, біздің әлемге осындай дәрігерлер көп болсын.”</h5>
+                <h6>Айлина</h6>
+                <p>Стоматология пациенті</p>
+              </div>
+            </div>
+
+            <!-- Single Testimonials Slide -->
+            <div class="single-testimonial-slide d-flex align-items-center">
+              <!-- Thumbnail -->
+              <div class="testimonial-thumb">
+                <img src="{% static 'website/img/bg-img/model1.jpg' %}" alt="">
+              </div>
+              <!-- Content -->
+              <div class="testimonial-content">
+                <h5>“Керемет дәрігерлерде седация астында 4 күрделі даналық тістерін алып тастау үшін операция жасалды-бұл нағыз тіс ертегісі! Ісіну дерлік жоқ, тігістер өте ыңғайлы және анестезиологқа ерекше рахмет әрқашан өте мейірімді болды және тағы 3 күн маған дәрумендер мен антибиотиктерді тамызды. Бір сөзбен айтқанда, Мен барлығына седация астында даналық тістерін алып тастауға кеңес беремін!”</h5>
+                <h6>Валерия</h6>
+                <p>Стоматология пациенті</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ***** Testimonials Area End ***** -->
+
+  <!-- ***** Blog Area Start ***** -->
+  <section class="dento-blog-area section-padding-100-0 clearfix">
+    <div class="container">
+      <div class="row">
+        <!-- Section Heading -->
+        <div class="col-12">
+          <div class="section-heading text-center">
+            <h2>Соңғы жаңалықтар</h2>
+            <div class="line"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <!-- Single Blog Item -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="single-blog-item mb-100">
+            <a href="./blog-details.html">
+              <img src="{% static 'website/img/bg-img/4.jpg' %}" alt="">
+            </a>
+            <!-- Blog Content -->
+            <div class="blog-content">
+              <a href="./blog-details.html" class="post-title">Аузыныздағы бактериялар өкпеңізге қалай зиян тигізуі мүмкін</a>
+              <p>Адамға зиян бактериялар — Бактериялар адамға екi жағдайда зиянды болуы мүмкiн. ...</p>
+              <div class="post-meta">
+                <a href="#"><i class="icon_clock_alt"></i> 28 наурыз 2021</a>
+                <a href="#"><i class="icon_chat_alt"></i> 3 Комментарий</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Single Blog Item -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="single-blog-item mb-100">
+            <a href="./blog-details.html">
+              <img src="{% static 'website/img/bg-img/5.jpg' %}" alt="">
+            </a>
+            <!-- Blog Content -->
+            <div class="blog-content">
+              <a href="./blog-details.html" class="post-title">Қандай тіс пастасын қолданған дұрыс?</a>
+              <p>іс пастасының бағасы қымбат болса, сапасы да мықты бола ма? Әлде дұрыс таңдау оған байланысты емес пе? Зиянды өнімді зиянсыздан қалай ...
+</p>
+              <div class="post-meta">
+                <a href="#"><i class="icon_clock_alt"></i> 11 Сәуір 2021</a>
+                <a href="#"><i class="icon_chat_alt"></i> 3 Комментарий</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Single Blog Item -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="single-blog-item mb-100">
+            <a href="./blog-details.html">
+              <img src="{% static 'website/img/bg-img/6.jpg' %}" alt="">
+            </a>
+            <!-- Blog Content -->
+            <div class="blog-content">
+              <a href="./blog-details.html" class="post-title">Неліктен сусындардан аулақ болу керек?</a>
+              <p>Қандай сусындардан аулақ болу керек. Рок жұлдызы немесе монстр сияқты энергетикалық сусындардан аулақ болыңыз, өйткені олар бос калория ...</p>
+              <div class="post-meta">
+                <a href="#"><i class="icon_clock_alt"></i> 2 Мамыр 2021</a>
+                <a href="#"><i class="icon_chat_alt"></i> 4 Комментарий</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ***** Blog Area End ***** -->
+
+  
+
+
+{% endblock %}

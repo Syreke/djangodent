@@ -1,0 +1,129 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Біздің бағалар{%endblock %}
+{% block meta_description %}Find our current prices for all major Dental Procedures.{% endblock %}
+
+{% block content %}
+
+
+
+  <!-- ***** Breadcrumb Area Start ***** -->
+  <div class="breadcumb-area bg-img bg-gradient-overlay" style="background-image: url({% static 'website/img/bg-img/12.jpg' %});">
+    <div class="container h-100">
+      <div class="row h-100 align-items-center">
+        <div class="col-12">
+          <h2 class="title">Біздің бағалар</h2>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="breadcumb--con">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item"><a href="#"><i class="fa fa-home"></i> Басты бет</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Біздің бағалар</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ***** Breadcrumb Area End ***** -->
+
+  <!-- ***** Dento Pricing Table Area Start ***** -->
+  <section class="dento-pricing-table-area section-padding-100">
+    <div class="container">
+      <div class="row">
+        <!-- Section Heading -->
+        <div class="col-12">
+          <div class="section-heading text-center">
+            <h2>Бағалар</h2>
+            <div class="line"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-12">
+          <div class="dento-price-table table-responsive">
+            <table class="table table-borderless mb-0">
+              <thead>
+                <tr>
+                  <th scope="col">Қызмет түрі</th>
+                  <th scope="col">Кезең</th>
+                  <th scope="col">Баға</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Үй жағдайында тістерді ағарту қызметі</th>
+                  <td>1 рет</td>
+                  <td>55.000 тг</td>
+                </tr>
+                <tr>
+                  <th scope="row">Клиникада тістерді ағарту қызметі</th>
+                  <td>1 рет</td>
+                  <td>100.000 тг</td>
+                </tr>
+                <tr>
+                  <th scope="row">Керамикалық сауыттар және тіс фарфорының пломбалары</th>
+                  <td>1 рет</td>
+                  <td>99.000 тг</td>
+                </tr>
+                <tr>
+                  <th scope="row">Тәждерді алып тастау, көпірлерге қызмет көрсету</th>
+                  <td>1 тіс</td>
+                  <td>50.000 тг</td>
+                </tr>
+                <tr>
+                  <th scope="row">Сағыз рецессиясын жабу</th>
+                  <td>1 рет</td>
+                  <td>400.000 тг</td>
+                </tr>
+                <tr>
+                  <th scope="row">Кеңес беру, көрсету және модельдерді дайындау</th>
+                  <td>1 рет</td>
+                  <td>35.000 тг</td>
+                </tr>
+                <tr>
+                  <th scope="row">Ескі инкрустацияны, ескі тәжді алып тастау</th>
+                  <td>1 рет</td>
+                  <td>90.000 тг</td>
+                </tr>
+                <tr>
+                  <th scope="row">Тістерді ағарту (2 доға)</th>
+                  <td>1 рет</td>
+                  <td>170.000 тг</td>
+                </tr>
+                <tr>
+                  <th scope="row">Импланттағы стандартты Фарфор және цирконий тәжі</th>
+                  <td>1 тіс</td>
+                  <td>490.000 тг</td>
+                </tr>
+                <tr>
+                  <th scope="row">Имплантты имплантациялау (бағасы қолданылатын жүйеге байланысты)</th>
+                  <td>1 тіс</td>
+                  <td>600.000 тг</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <div class="more-btn text-center mt-50">
+            <a href="#" class="btn dento-btn">Толығырақ <i class="fa fa-angle-double-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ***** Dento Pricing Table Area End ***** -->
+
+  
+
+
+{% endblock %}
